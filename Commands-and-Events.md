@@ -23,7 +23,6 @@ event.setCancelled(true);
 ```
 
 <br>
-<br>
 The according ImageRenderer can be obtained by
 ```java
 event.getRenderer();

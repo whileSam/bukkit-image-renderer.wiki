@@ -12,3 +12,4 @@ It is highly customizable and has a built-in API (for further information see se
 
 ## Planned features/TODO
 * Multi-language support
+* Thread-safe rendering

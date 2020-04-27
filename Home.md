@@ -1,0 +1,14 @@
+# Particle Image Renderer
+
+## Introduction
+The image renderer plugin is for rendering 2D images, such as _.png_ or _.jpg_ files (more are possible, see section "Images").
+It converts each pixel into Minecraft particles. It can be run on all Minecraft servers that support bukkit/spigot plugins.
+It is highly customizable and has a built-in API (for further information see section "API").
+
+## Existing features
+* Built-in command to display images
+* Intuitive API for other programmers
+* Custom event for better monitoring
+
+## Planned features/TODO
+* Multi-language support

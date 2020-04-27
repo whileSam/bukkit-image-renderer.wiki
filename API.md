@@ -8,6 +8,7 @@ For the following code examples, a basic knowledge of Java and the Bukkit/Spigot
 ```java
 package your.package.goes.here;
 
+import org.bukkit.Location;
 import org.bukkit.entity.Player;
 import me.trysam.imagerenderer.api.ParticleImageRenderingAPI;
 

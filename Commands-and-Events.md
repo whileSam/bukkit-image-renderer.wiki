@@ -21,7 +21,7 @@ The ImageRenderingEvent is fired whenever an image gets drawn. It can be cancell
 ```java
 event.setCancelled(true);
 ```
-<br><br>
+<br>
 The according ImageRenderer can be obtained by
 ```java
 event.getRenderer();

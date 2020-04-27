@@ -1,7 +1,7 @@
 # API
 ## Introduction
 The image renderer API is designed to be used by other developers. <br>It is easy to understand and easy to implement.<br><br>
-For the following code examples, a basic knowledge of Java and the Bukkit/Spigot-API is required. <strong>This is no Java-Tutorial!</strong>
+For the following code examples, a basic knowledge of Java and the Bukkit/Spigot-API is required.<br><strong>This is no Java-Tutorial!</strong>
 
 ## Code examples
 ### Simple example where the image gets rendered at the player's location.

@@ -18,12 +18,14 @@ Rotation arguments consist of two parts: The axis and the angle in degrees. Both
 
 ## The <em>ImageRenderingEvent</em>
 The ImageRenderingEvent is fired whenever an image gets drawn. It can be cancelled using 
+
 ```java
 event.setCancelled(true);
 ```
 
 <br>
 The according ImageRenderer can be obtained by
+
 ```java
-event.getRenderer();
+event.setCancelled(true);
 ```

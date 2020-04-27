@@ -27,5 +27,5 @@ event.setCancelled(true);
 The according ImageRenderer can be obtained by
 
 ```java
-event.setCancelled(true);
+event.getRenderer();
 ```

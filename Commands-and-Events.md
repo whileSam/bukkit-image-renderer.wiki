@@ -6,9 +6,9 @@ The most basic valid input is:<br><br>
 `/ri <image>`<br><br>
 When you wish to render the image at a specific coordinate, rather than the player location, you may enter:<br><br>
 `/ri <image> <x> <y> <z>`<br><br>
-When the image should be rotated you can append as much rotation arguments as you desire.<br>
+When the image should be rotated you can append as much rotation arguments as you desire.<br><br>
 <strong>Note: The provided rotation arguments are calculated in local space</strong><br><br>
-Rotation arguments consist of two parts: The axis and the angle in degrees. <br>Both parts are written <strong>together</strong>.<br>
+Rotation arguments consist of two parts: The axis and the angle in degrees. <br>Both parts are written <strong>together</strong>.<br><br>
 <strong>Note: Order of rotation arguments matters when a specific result is desired! (<em>x30 y90<em> is other than <em>y90 x30</em>)</strong>
 
 ### Examples
